@@ -1,4 +1,4 @@
-The  Training in the UK is crucial for acquiring expertise in project management best practices, with more than 100,000 professionals certified worldwide. Simpliaxis provides a thorough PRINCE2 Foundation and Practitioner Course in the UK, featuring a well-structured curriculum and experienced instructors, guaranteeing that you will develop comprehensive knowledge and practical skills. Opt for Simpliaxis to receive top-tier PRINCE2® Foundation and Practitioner training and enhance your career prospects today.
+The Prince2 Foundation and Practitioner Certification Training in the UK is crucial for acquiring expertise in project management best practices, with more than 100,000 professionals certified worldwide. Simpliaxis provides a thorough PRINCE2 Foundation and Practitioner Course in the UK, featuring a well-structured curriculum and experienced instructors, guaranteeing that you will develop comprehensive knowledge and practical skills. Opt for Simpliaxis to receive top-tier PRINCE2® Foundation and Practitioner training and enhance your career prospects today.
 
 # **Course Overview**
 
